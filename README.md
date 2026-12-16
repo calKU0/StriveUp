@@ -21,16 +21,17 @@ All services and apps are deployed to Azure App Service, Azure SQL Database, and
 ## Table of Contents
 
 1. [Features](#features)
-2. [Architecture](#architecture)
-3. [Tech Stack](#tech-stack)
-4. [Repository Structure](#repository-structure)
-5. [Prerequisites](#prerequisites)
-6. [Getting Started](#getting-started)
-7. [Configuration](#configuration)
-8. [External Integrations](#external-integrations)
-9. [Deployment](#deployment)
-10. [Contributing](#contributing)
-11. [License](#license)
+2. [Screenshots](#screenshots)
+3. [Architecture](#architecture)
+4. [Tech Stack](#tech-stack)
+5. [Repository Structure](#repository-structure)
+6. [Prerequisites](#prerequisites)
+7. [Getting Started](#getting-started)
+8. [Configuration](#configuration)
+9. [External Integrations](#external-integrations)
+10. [Deployment](#deployment)
+11. [Contributing](#contributing)
+12. [License](#license)
 
 ---
 
@@ -42,6 +43,32 @@ All services and apps are deployed to Azure App Service, Azure SQL Database, and
 - **Rich Charts**: View detailed charts for heart rate, speed, elevation, cadence, etc.
 - **Multi-Platform**: Accessible via web browser or native mobile app (iOS, Android, Windows).
 - **External Sync**: Import data from Garmin Connect, ZEPP OS, and other providers via Azure Functions.
+
+---
+
+## Screenshots
+
+The people and activities are made up.
+
+### Feed and goals
+
+![Feed and goals](Screenshots/feed.png)
+
+### Activity charts
+
+Pace and heart rate over time.
+
+![Activity charts](Screenshots/charts.png)
+
+### Medals
+
+![Medals](Screenshots/medals.png)
+
+### On a phone
+
+Feed, activity and profile.
+
+![On a phone](Screenshots/mobile.png)
 
 ---
 
